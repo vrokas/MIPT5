@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MIPT5 - Rates</string>
+    <string name="hint_filter">Filter by currency code (e.g. USD)</string>
+    <string name="loading">Loading rates...</string>
+    <string name="load_failed">Failed to load rates</string>
+</resources>
